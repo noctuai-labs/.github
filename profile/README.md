@@ -2,6 +2,9 @@
 
 **Polski** · [English](https://github.com/noctuai-labs/.github/blob/main/profile/README.en.md)
 
+> [!NOTE]
+> **Szukasz aktualnej produkcyjnej platformy przemysłowej Noctuai?** To konto zawiera otwarte archiwum badawczo-rozwojowe projektu NCBR (`POIR.01.01.01-00-0611/20`). Aktualna platforma on-premise Noctuai, oficjalne pakiety wdrożeniowe Docker / VMS / MCP oraz darmowy 30-dniowy trial są dostępne na **[noctuai.com/pl](https://noctuai.com/pl/)**, **[noctuai.com/pl/pricing](https://noctuai.com/pl/pricing/)** oraz w organizacji **[github.com/Noctuai](https://github.com/Noctuai)**.
+
 W Noctuai opracowaliśmy system, który analizuje obraz z kamer na urządzeniach brzegowych. Tutaj udostępniamy wyniki prac nad wykrywaniem **upadków osób** oraz **ognia i dymu**.
 
 Projekt [POIR.01.01.01-00-0611/20](https://www.gov.pl/attachment/86f90eb4-9baa-45cd-b103-fd1207a024de#page=5) otrzymał dofinansowanie za pośrednictwem Narodowego Centrum Badań i Rozwoju (NCBR) w ramach Programu Operacyjnego Inteligentny Rozwój.
